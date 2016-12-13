@@ -6,3 +6,4 @@
 ##Ссылки
 * [Документация по KML](https://developers.google.com/kml/documentation/)
 * [Реализация KML-сервера](https://developers.google.com/kml/documentation/kml_tut#-_5)
+* [Эфемериды RINEX](ftp://ftp.glonass-iac.ru/MCC/BRDC/)
