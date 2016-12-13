@@ -6,3 +6,4 @@
 
 ##Ссылки
   * [Документация по KML](https://developers.google.com/kml/documentation/)
+  * [Эфемериды RINEX](ftp://ftp.glonass-iac.ru/MCC/BRDC/)
